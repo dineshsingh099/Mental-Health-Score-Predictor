@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://mental-health-score-predictor-tp8x.onrender.com";
 
 export async function predictMentalHealth(payload) {
 	const res = await fetch(`${API_BASE}/predict`, {
